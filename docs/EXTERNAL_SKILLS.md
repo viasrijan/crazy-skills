@@ -7,6 +7,7 @@ registry — the repo remains the sorting/linking authority.
 
 | Pack | Repo | Stars | License | Local path | Why linked |
 |---|---|---|---|---|---|
+| Forma | `wrong-nebula/forma` | 10.6k | GPL-3.0 | `../forma` | Trial: headless Rust geometry/CAD kernel, linked as a skill only — never vendored (GPL) |
 | Remotion | `remotion-dev/skills` | 8.9k | none at root | `../remotion-skills/skills` | Official, version 4.0.548 matches the installed renderer |
 | Vercel web | `vercel-labs/agent-skills` | 35.5k | none at root | `../web-skills/skills` | Official React/Next/Vercel guidance |
 | PixelFX | `patch-gg/pixelfx` | 11.5k | MIT | `../pixelfx-skills/skills` | 27 MB of effect assets |
