@@ -1,8 +1,8 @@
-﻿# Crazy Skills
+# Crazy Skills
 
-[![GitHub stars](https://img.shields.io/github/stars/viasrijan/crazy-skills?style=social)](https://github.com/viasrijan/crazy-skills) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://img.shields.io/github/actions/workflow/status/viasrijan/crazy-skills/ci.yml?label=ci)](https://github.com/viasrijan/crazy-skills/actions) [![Skills](https://img.shields.io/badge/skills-65-brightgreen)](docs/CATALOG.md) [![OpenCode](https://img.shields.io/badge/OpenCode-native-blue)](https://opencode.ai)
+[![GitHub stars](https://img.shields.io/github/stars/viasrijan/crazy-skills?style=social)](https://github.com/viasrijan/crazy-skills) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![CI](https://img.shields.io/github/actions/workflow/status/viasrijan/crazy-skills/ci.yml?label=ci)](https://github.com/viasrijan/crazy-skills/actions) [![Skills](https://img.shields.io/badge/skills-266-brightgreen)](docs/CATALOG.md) [![OpenCode](https://img.shields.io/badge/OpenCode-native-blue)](https://opencode.ai)
 
-> **Curated OpenCode-native skills â€” the best code from the best sectors, organized to use strategically without context overload.** 18 Core always-on, 35 Extended on demand. Two-tier smart catalog.
+> **Curated OpenCode-native skills â€” the best code from the best sectors, organized to use strategically without context overload.** 23 Core always-on, 243 Extended on demand. One curated source; link only what each agent needs.
 
 **Sources:** `obra/superpowers` Â· `VoltAgent/skills` Â· `addyosmani/agent-skills` Â· `alirezarezvani/claude-skills` Â· `d-o-hub/readme-best-practices` Â· `brixtonpham/claude-config` Â· Anthropic skills
 

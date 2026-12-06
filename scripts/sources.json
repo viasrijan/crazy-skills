@@ -1,8 +1,13 @@
-﻿{
+{
   "superpowers": "obra/superpowers@main",
   "voltagent": "VoltAgent/skills@main",
   "addy-agent": "addyosmani/agent-skills@main",
   "alireza": "alirezarezvani/claude-skills@main",
   "readme": "d-o-hub/github-template-ai-agents@main",
-  "prompt-enhancer": "brixtonpham/claude-config@main"
+  "prompt-enhancer": "brixtonpham/claude-config@main",
+  "ffmpeg": "kajisho5/ffmpeg-skill@main",
+  "gamedev": "gamedev-skills/awesome-gamedev-agent-skills@main",
+  "game-studios": "Donchitos/Claude-Code-Game-Studios@main",
+  "threejs": "majidmanzarpour/threejs-game-skills@main",
+  "blender": "arjun988/blender-skills@main"
 }

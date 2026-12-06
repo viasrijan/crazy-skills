@@ -1,4 +1,4 @@
-﻿# Attribution
+# Attribution
 
 This repo composes the best parts of upstream skills. Every canonical `SKILL.md` cites its sources in its footer; this file is the repo-level record.
 
@@ -79,5 +79,28 @@ Commit SHAs are pinned at `main` head at time of `scripts/sync-upstream.ps1 --ap
 | `mcp-server-builder` | extended | `alirezarezvani` POWERFUL mcp-server-builder | MIT |
 | `tech-debt-tracker` | extended | `alirezarezvani` POWERFUL tech-debt-tracker | MIT |
 | `canvas-design` | extended | `anthropics/skills` canvas-design | Apache-2.0 |
+
+## Added 2026-12-06 (verified via GitHub API)
+
+| Source ID | Repo | Stars | Pushed | License | Folded skills |
+|---|---|---|---|---|---|
+| `ffmpeg` | [`kajisho5/ffmpeg-skill`](https://github.com/kajisho5/ffmpeg-skill) | 14.6k | 2026-12-05 | MIT | `ffmpeg-skill` (+ scripts/references/templates) |
+| `gamedev` | [`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 13.6k | 2026-12-04 | Apache-2.0 | 79 cross-engine discipline skills + router |
+| `game-studios` | [`Donchitos/Claude-Code-Game-Studios`](https://github.com/Donchitos/Claude-Code-Game-Studios) | 42.3k | 2026-11-09 | MIT | unique studio workflow skills only |
+| `threejs` | [`majidmanzarpour/threejs-game-skills`](https://github.com/majidmanzarpour/threejs-game-skills) | 3.4k | 2026-11-27 | MIT | 10 web-3D game skills |
+| `blender` | [`arjun988/blender-skills`](https://github.com/arjun988/blender-skills) | 6.1k | 2026-11-06 | MIT | 12 core modelling/animation skills |
+
+Local 2026-11/12 additions (`video/*`, `design/ui-craft`, `extended/animate*`,
+`extended/apple-design`, `extended/emil-design-eng`, `extended/ask-sonner`,
+`extended/pick-ui-library`, `extended/prototype`, `macos/*`) came from the
+locally installed set; `ui-craft` cites `vercel-labs/agent-skills`, and the
+animation skills cite Emil Kowalski / animations.dev.
+
+**Linked, not vendored** (no license file at repo root, so not copied into this
+MIT repo): `remotion-dev/skills` (8.9k, official, v4.0.548) and
+`vercel-labs/agent-skills` (35.5k, official). `patch-gg/pixelfx` (MIT) is linked
+rather than copied because its assets are ~27 MB. See `docs/EXTERNAL_SKILLS.md`.
+
+Duplicates were resolved by skill name; the first trusted source wins.
 
 Per-skill footers repeat the source and link. To update SHAs: `.\scripts\sync-upstream.ps1 --apply` then `.\scripts\generate-catalog.ps1`.

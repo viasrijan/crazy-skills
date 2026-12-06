@@ -1,392 +1,1598 @@
-﻿[
+[
     {
-        "name":  "crazy-skills-catalog",
-        "description":  "Use when you need a skill not in Core, want to browse all 60+ extended skills, or don\u0027t know which skill fits â€” discover and install on demand.",
-        "path":  "skills/_catalog/crazy-skills-catalog/SKILL.md",
-        "group":  "_catalog"
+        "name": "crazy-skills-catalog",
+        "description": "Use when you need a skill not in Core, want to browse all 60+ extended skills, or don't know which skill fits — discover and install on demand.",
+        "path": "skills/_catalog/crazy-skills-catalog/SKILL.md",
+        "group": "_catalog"
     },
     {
-        "name":  "subagent-driven-development",
-        "description":  "Use when executing implementation plans with independent tasks in the current session",
-        "path":  "skills/build/subagent-driven-development/SKILL.md",
-        "group":  "build"
+        "name": "subagent-driven-development",
+        "description": "Use when executing implementation plans with independent tasks in the current session",
+        "path": "skills/build/subagent-driven-development/SKILL.md",
+        "group": "build"
     },
     {
-        "name":  "frontend-design",
-        "description":  "Use when building or auditing frontend UI â€” components, design systems, or avoiding generic AI aesthetics. Applies production-grade design principles and Vercel interface guidelines.",
-        "path":  "skills/design/frontend-design/SKILL.md",
-        "group":  "design"
+        "name": "frontend-design",
+        "description": "Use when building or auditing frontend UI — components, design systems, or avoiding generic AI aesthetics. Applies production-grade design principles and Vercel interface guidelines.",
+        "path": "skills/design/frontend-design/SKILL.md",
+        "group": "design"
     },
     {
-        "name":  "system-architecture",
-        "description":  "Use when designing system architecture, microservices, or evaluating scalability and technology trade-offs â€” microservices review and risk identification.",
-        "path":  "skills/design/system-architecture/SKILL.md",
-        "group":  "design"
+        "name": "system-architecture",
+        "description": "Use when designing system architecture, microservices, or evaluating scalability and technology trade-offs — microservices review and risk identification.",
+        "path": "skills/design/system-architecture/SKILL.md",
+        "group": "design"
     },
     {
-        "name":  "git-workflow-and-versioning",
-        "description":  "Use when making any code change â€” trunk-based development, atomic commits, change sizing (~100 lines), and the commit-as-save-point pattern.",
-        "path":  "skills/devops/git-workflow-and-versioning/SKILL.md",
-        "group":  "devops"
+        "name": "ui-craft",
+        "description": "Use when building or refining any UI — components, pages, or design systems. Unified framework merging Vercel/Anthropics system design (tokens, anti-slop, WCAG) with Emil Kowalski motion polish (animation decision, easing, micro-interactions). Best of both for production-grade UI.",
+        "path": "skills/design/ui-craft/SKILL.md",
+        "group": "design"
     },
     {
-        "name":  "using-git-worktrees",
-        "description":  "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
-        "path":  "skills/devops/using-git-worktrees/SKILL.md",
-        "group":  "devops"
+        "name": "git-workflow-and-versioning",
+        "description": "Use when making any code change — trunk-based development, atomic commits, change sizing (~100 lines), and the commit-as-save-point pattern.",
+        "path": "skills/devops/git-workflow-and-versioning/SKILL.md",
+        "group": "devops"
     },
     {
-        "name":  "documentation-and-adrs",
-        "description":  "Use when making architectural decisions, changing APIs, or shipping features â€” write Architecture Decision Records and API docs that capture the why.",
-        "path":  "skills/docs/documentation-and-adrs/SKILL.md",
-        "group":  "docs"
+        "name": "using-git-worktrees",
+        "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+        "path": "skills/devops/using-git-worktrees/SKILL.md",
+        "group": "devops"
     },
     {
-        "name":  "readme-generation",
-        "description":  "Use when writing, rewriting, or auditing a GitHub README.md â€” generate high-converting README with badges, SVG logo, and 2026 best-practice audit.",
-        "path":  "skills/docs/readme-generation/SKILL.md",
-        "group":  "docs"
+        "name": "documentation-and-adrs",
+        "description": "Use when making architectural decisions, changing APIs, or shipping features — write Architecture Decision Records and API docs that capture the why.",
+        "path": "skills/docs/documentation-and-adrs/SKILL.md",
+        "group": "docs"
     },
     {
-        "name":  "accessibility",
-        "description":  "Use when improving accessibility â€” WCAG 2.2 compliance across Perceivable, Operable, Understandable, Robust.",
-        "path":  "skills/extended/accessibility/SKILL.md",
-        "group":  "extended"
+        "name": "readme-generation",
+        "description": "Use when writing, rewriting, or auditing a GitHub README.md — generate high-converting README with badges, SVG logo, and 2026 best-practice audit.",
+        "path": "skills/docs/readme-generation/SKILL.md",
+        "group": "docs"
     },
     {
-        "name":  "adverse-review",
-        "description":  "Use when you want adversarial multi-agent review â€” 3 reviewers (Auditor, Adversary, Pragmatist) for high-stakes changes.",
-        "path":  "skills/extended/adverse-review/SKILL.md",
-        "group":  "extended"
+        "name": "accessibility",
+        "description": "",
+        "path": "skills/extended/accessibility/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "aeo",
-        "description":  "Use when optimizing for Answer Engine Optimization â€” LLM citation tracking and E-E-A-T.",
-        "path":  "skills/extended/aeo/SKILL.md",
-        "group":  "extended"
+        "name": "adverse-review",
+        "description": "",
+        "path": "skills/extended/adverse-review/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "agent-designer",
-        "description":  "Use when designing multi-agent orchestration â€” patterns for delegation and coordination.",
-        "path":  "skills/extended/agent-designer/SKILL.md",
-        "group":  "extended"
+        "name": "aeo",
+        "description": "",
+        "path": "skills/extended/aeo/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "api-and-interface-design",
-        "description":  "Use when designing APIs or module boundaries â€” contract-first, Hyrum Law, error semantics.",
-        "path":  "skills/extended/api-and-interface-design/SKILL.md",
-        "group":  "extended"
+        "name": "agent-designer",
+        "description": "",
+        "path": "skills/extended/agent-designer/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "best-practices",
-        "description":  "Use when applying web best practices â€” security headers, modern APIs, error handling.",
-        "path":  "skills/extended/best-practices/SKILL.md",
-        "group":  "extended"
+        "name": "animate",
+        "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
+        "path": "skills/extended/animate/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "browser-testing-with-devtools",
-        "description":  "Use when testing or debugging browser apps â€” Chrome DevTools MCP for DOM, console, network, and traces.",
-        "path":  "skills/extended/browser-testing-with-devtools/SKILL.md",
-        "group":  "extended"
+        "name": "animate-expo",
+        "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
+        "path": "skills/extended/animate-expo/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "canvas-design",
-        "description":  "Use when rendering layout-based visual designs in PNG/PDF with design principles.",
-        "path":  "skills/extended/canvas-design/SKILL.md",
-        "group":  "extended"
+        "name": "animation-vocabulary",
+        "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
+        "path": "skills/extended/animation-vocabulary/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "ceo-advisor",
-        "description":  "Use when making CEO decisions â€” vision, market, and organizational strategy.",
-        "path":  "skills/extended/ceo-advisor/SKILL.md",
-        "group":  "extended"
+        "name": "api-and-interface-design",
+        "description": "",
+        "path": "skills/extended/api-and-interface-design/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "ci-cd-and-automation",
-        "description":  "Use when setting up or modifying build and deploy pipelines â€” shift left, quality gates.",
-        "path":  "skills/extended/ci-cd-and-automation/SKILL.md",
-        "group":  "extended"
+        "name": "apple-design",
+        "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
+        "path": "skills/extended/apple-design/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "content-creator",
-        "description":  "Use when creating SEO blog content â€” topic research, outline, draft, and optimization.",
-        "path":  "skills/extended/content-creator/SKILL.md",
-        "group":  "extended"
+        "name": "ask-sonner",
+        "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode.",
+        "path": "skills/extended/ask-sonner/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "context-engineering",
-        "description":  "Use when output quality drops or you switch tasks â€” feed agents the right information at the right time.",
-        "path":  "skills/extended/context-engineering/SKILL.md",
-        "group":  "extended"
+        "name": "best-practices",
+        "description": "",
+        "path": "skills/extended/best-practices/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "create-voltagent",
-        "description":  "Use when creating a new VoltAgent project â€” scaffold with Hono/Elysia, provider, and workflow.",
-        "path":  "skills/extended/create-voltagent/SKILL.md",
-        "group":  "extended"
+        "name": "browser-testing-with-devtools",
+        "description": "",
+        "path": "skills/extended/browser-testing-with-devtools/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "cto-advisor",
-        "description":  "Use when making CTO decisions â€” tech debt, team scaling, architecture, and DORA metrics.",
-        "path":  "skills/extended/cto-advisor/SKILL.md",
-        "group":  "extended"
+        "name": "canvas-design",
+        "description": "",
+        "path": "skills/extended/canvas-design/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "deep-research",
-        "description":  "Use when running autonomous research â€” plan, search, read, and synthesize into reports.",
-        "path":  "skills/extended/deep-research/SKILL.md",
-        "group":  "extended"
+        "name": "ceo-advisor",
+        "description": "",
+        "path": "skills/extended/ceo-advisor/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "doubt-driven-development",
-        "description":  "Use when stakes are high â€” adversarial fresh-context review of every non-trivial decision.",
-        "path":  "skills/extended/doubt-driven-development/SKILL.md",
-        "group":  "extended"
+        "name": "ci-cd-and-automation",
+        "description": "",
+        "path": "skills/extended/ci-cd-and-automation/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "frontend-ui-engineering",
-        "description":  "Use when building UI components â€” design systems, state, responsive, a11y.",
-        "path":  "skills/extended/frontend-ui-engineering/SKILL.md",
-        "group":  "extended"
+        "name": "content-creator",
+        "description": "",
+        "path": "skills/extended/content-creator/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "gdpr",
-        "description":  "Use when handling GDPR compliance â€” data mapping, consent, and retention.",
-        "path":  "skills/extended/gdpr/SKILL.md",
-        "group":  "extended"
+        "name": "context-engineering",
+        "description": "",
+        "path": "skills/extended/context-engineering/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "idea-refine",
-        "description":  "Use when you have a rough concept that needs divergent and convergent exploration.",
-        "path":  "skills/extended/idea-refine/SKILL.md",
-        "group":  "extended"
+        "name": "create-voltagent",
+        "description": "",
+        "path": "skills/extended/create-voltagent/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "incremental-implementation",
-        "description":  "Use when implementing changes touching multiple files â€” thin vertical slices, feature flags, rollback-friendly.",
-        "path":  "skills/extended/incremental-implementation/SKILL.md",
-        "group":  "extended"
+        "name": "cto-advisor",
+        "description": "",
+        "path": "skills/extended/cto-advisor/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "interview-me",
-        "description":  "Use when the request is underspecified â€” interview one question at a time until 95% confidence.",
-        "path":  "skills/extended/interview-me/SKILL.md",
-        "group":  "extended"
+        "name": "deep-research",
+        "description": "",
+        "path": "skills/extended/deep-research/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "iso27001",
-        "description":  "Use when implementing ISO 27001 controls â€” ISMS, risk assessment, and annex controls.",
-        "path":  "skills/extended/iso27001/SKILL.md",
-        "group":  "extended"
+        "name": "doubt-driven-development",
+        "description": "",
+        "path": "skills/extended/doubt-driven-development/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "local-seo-manager",
-        "description":  "Use when optimizing for local SEO â€” GBP, NAP, Map-Pack, and local citations.",
-        "path":  "skills/extended/local-seo-manager/SKILL.md",
-        "group":  "extended"
+        "name": "emil-design-eng",
+        "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great.",
+        "path": "skills/extended/emil-design-eng/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "mcp-server-builder",
-        "description":  "Use when building an MCP server from an OpenAPI spec.",
-        "path":  "skills/extended/mcp-server-builder/SKILL.md",
-        "group":  "extended"
+        "name": "find-animation-opportunities",
+        "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead.",
+        "path": "skills/extended/find-animation-opportunities/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "observability-and-instrumentation",
-        "description":  "Use when adding telemetry â€” structured logging, RED metrics, OpenTelemetry tracing for production.",
-        "path":  "skills/extended/observability-and-instrumentation/SKILL.md",
-        "group":  "extended"
+        "name": "frontend-ui-engineering",
+        "description": "",
+        "path": "skills/extended/frontend-ui-engineering/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "performance",
-        "description":  "Use when optimizing web performance â€” field/lab measurement, traces, and loading fixes.",
-        "path":  "skills/extended/performance/SKILL.md",
-        "group":  "extended"
+        "name": "gdpr",
+        "description": "",
+        "path": "skills/extended/gdpr/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "planning-and-task-breakdown",
-        "description":  "Use when you have a spec and need small verifiable tasks with acceptance criteria.",
-        "path":  "skills/extended/planning-and-task-breakdown/SKILL.md",
-        "group":  "extended"
+        "name": "idea-refine",
+        "description": "",
+        "path": "skills/extended/idea-refine/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "product-manager-toolkit",
-        "description":  "Use when acting as product manager â€” RICE, PRDs, backlog, and roadmap.",
-        "path":  "skills/extended/product-manager-toolkit/SKILL.md",
-        "group":  "extended"
+        "name": "improve-animations",
+        "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff.",
+        "path": "skills/extended/improve-animations/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "research-orchestrator",
-        "description":  "Use when orchestrating research â€” pulse, litreview, dossier, and grants.",
-        "path":  "skills/extended/research-orchestrator/SKILL.md",
-        "group":  "extended"
+        "name": "incremental-implementation",
+        "description": "",
+        "path": "skills/extended/incremental-implementation/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "saas-metrics-coach",
-        "description":  "Use when tracking SaaS metrics â€” MRR, churn, CAC, and financial analysis.",
-        "path":  "skills/extended/saas-metrics-coach/SKILL.md",
-        "group":  "extended"
+        "name": "interview-me",
+        "description": "",
+        "path": "skills/extended/interview-me/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "seo",
-        "description":  "Use when optimizing for SEO â€” technical, on-page, structured data, and mobile-friendliness.",
-        "path":  "skills/extended/seo/SKILL.md",
-        "group":  "extended"
+        "name": "iso27001",
+        "description": "",
+        "path": "skills/extended/iso27001/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "soc2",
-        "description":  "Use when preparing for SOC 2 â€” trust criteria, evidence collection, and auditor readiness.",
-        "path":  "skills/extended/soc2/SKILL.md",
-        "group":  "extended"
+        "name": "local-seo-manager",
+        "description": "",
+        "path": "skills/extended/local-seo-manager/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "source-driven-development",
-        "description":  "Use when you need authoritative framework code â€” verify and cite official docs.",
-        "path":  "skills/extended/source-driven-development/SKILL.md",
-        "group":  "extended"
+        "name": "mcp-server-builder",
+        "description": "",
+        "path": "skills/extended/mcp-server-builder/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "spec-driven-development",
-        "description":  "Use when starting a new project or significant change â€” write a PRD before any code.",
-        "path":  "skills/extended/spec-driven-development/SKILL.md",
-        "group":  "extended"
+        "name": "observability-and-instrumentation",
+        "description": "",
+        "path": "skills/extended/observability-and-instrumentation/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "tech-debt-tracker",
-        "description":  "Use when assessing tech debt â€” scan, score severity, and generate prioritized remediation plans.",
-        "path":  "skills/extended/tech-debt-tracker/SKILL.md",
-        "group":  "extended"
+        "name": "performance",
+        "description": "",
+        "path": "skills/extended/performance/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "voltagent-best-practices",
-        "description":  "Use when building VoltAgent projects â€” choose agents vs workflows, layout, memory, and observability patterns.",
-        "path":  "skills/extended/voltagent-best-practices/SKILL.md",
-        "group":  "extended"
+        "name": "pick-ui-library",
+        "description": "Pick the right library for a given frontend task from a curated, opinionated list — numbers, OTP inputs, charts, command menus, virtualization, drag and drop, toasts, state, styling, and more. Only runs when explicitly invoked; it does not trigger on its own.",
+        "path": "skills/extended/pick-ui-library/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "voltagent-core-reference",
-        "description":  "Use when you need VoltAgent class reference â€” constructor options, lifecycle, and runtime behavior.",
-        "path":  "skills/extended/voltagent-core-reference/SKILL.md",
-        "group":  "extended"
+        "name": "planning-and-task-breakdown",
+        "description": "",
+        "path": "skills/extended/planning-and-task-breakdown/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "voltagent-docs-bundle",
-        "description":  "Use when you need version-matched VoltAgent docs â€” lookup API signatures and guides from node_modules.",
-        "path":  "skills/extended/voltagent-docs-bundle/SKILL.md",
-        "group":  "extended"
+        "name": "product-manager-toolkit",
+        "description": "",
+        "path": "skills/extended/product-manager-toolkit/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "web-quality-audit",
-        "description":  "Use when auditing web quality â€” orchestrate performance, a11y, SEO, best-practices across Lighthouse categories.",
-        "path":  "skills/extended/web-quality-audit/SKILL.md",
-        "group":  "extended"
+        "name": "prototype",
+        "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right. Only runs when explicitly invoked; it does not trigger on its own.",
+        "path": "skills/extended/prototype/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "using-crazy-skills",
-        "description":  "Use when starting any conversation in a Crazy Skills project â€” establishes how to find and use Crazy Skills, requiring skill invocation before ANY response including clarifying questions",
-        "path":  "skills/meta/using-crazy-skills/SKILL.md",
-        "group":  "meta"
+        "name": "research-orchestrator",
+        "description": "",
+        "path": "skills/extended/research-orchestrator/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "writing-skills",
-        "description":  "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
-        "path":  "skills/meta/writing-skills/SKILL.md",
-        "group":  "meta"
+        "name": "review-animations",
+        "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+        "path": "skills/extended/review-animations/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "core-web-vitals",
-        "description":  "Use when diagnosing or optimizing LCP, INP, CLS â€” Core Web Vitals at the 75th percentile (LCP â‰¤2.5s, INP â‰¤200ms, CLS â‰¤0.1).",
-        "path":  "skills/performance/core-web-vitals/SKILL.md",
-        "group":  "performance"
+        "name": "saas-metrics-coach",
+        "description": "",
+        "path": "skills/extended/saas-metrics-coach/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "performance-optimization",
-        "description":  "Use when optimizing performance â€” measure first, then profile, bundle, and fix loading or runtime. Covers Core Web Vitals targets, profiling workflows, and React/Next.js patterns.",
-        "path":  "skills/performance/performance-optimization/SKILL.md",
-        "group":  "performance"
+        "name": "seo",
+        "description": "",
+        "path": "skills/extended/seo/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "context-compression",
-        "description":  "Use when agent sessions generate long histories, context window limits are hit, or you need to preserve decisions and artifact trails across compression.",
-        "path":  "skills/productivity/context-compression/SKILL.md",
-        "group":  "productivity"
+        "name": "soc2",
+        "description": "",
+        "path": "skills/extended/soc2/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "prompt-enhancement",
-        "description":  "Use when enhancing or optimizing input prompts â€” transform vague prompts into precision instructions with RSCIT, hallucination guards, and compression to get the best results.",
-        "path":  "skills/productivity/prompt-enhancement/SKILL.md",
-        "group":  "productivity"
+        "name": "source-driven-development",
+        "description": "",
+        "path": "skills/extended/source-driven-development/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "token-efficiency",
-        "description":  "Use when you want to minimize token usage â€” efficient file reads, command execution, output handling, and model selection for cost-effective sessions.",
-        "path":  "skills/productivity/token-efficiency/SKILL.md",
-        "group":  "productivity"
+        "name": "spec-driven-development",
+        "description": "",
+        "path": "skills/extended/spec-driven-development/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "systematic-debugging",
-        "description":  "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
-        "path":  "skills/quality/systematic-debugging/SKILL.md",
-        "group":  "quality"
+        "name": "tech-debt-tracker",
+        "description": "",
+        "path": "skills/extended/tech-debt-tracker/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "test-driven-development",
-        "description":  "Use when implementing any feature or bugfix, before writing implementation code",
-        "path":  "skills/quality/test-driven-development/SKILL.md",
-        "group":  "quality"
+        "name": "voltagent-best-practices",
+        "description": "",
+        "path": "skills/extended/voltagent-best-practices/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "verification-before-completion",
-        "description":  "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
-        "path":  "skills/quality/verification-before-completion/SKILL.md",
-        "group":  "quality"
+        "name": "voltagent-core-reference",
+        "description": "",
+        "path": "skills/extended/voltagent-core-reference/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "receiving-code-review",
-        "description":  "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
-        "path":  "skills/review/receiving-code-review/SKILL.md",
-        "group":  "review"
+        "name": "voltagent-docs-bundle",
+        "description": "",
+        "path": "skills/extended/voltagent-docs-bundle/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "requesting-code-review",
-        "description":  "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
-        "path":  "skills/review/requesting-code-review/SKILL.md",
-        "group":  "review"
+        "name": "web-quality-audit",
+        "description": "",
+        "path": "skills/extended/web-quality-audit/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "security-and-hardening",
-        "description":  "Use when handling user input, auth, secrets, or external integrations â€” prevent OWASP Top 10, enforce auth patterns, secrets management, and dependency auditing.",
-        "path":  "skills/security/security-and-hardening/SKILL.md",
-        "group":  "security"
+        "name": "write-swift",
+        "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.",
+        "path": "skills/extended/write-swift/SKILL.md",
+        "group": "extended"
     },
     {
-        "name":  "brainstorming",
-        "description":  "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
-        "path":  "skills/workflow/brainstorming/SKILL.md",
-        "group":  "workflow"
+        "name": "adopt",
+        "description": "Brownfield audit — do existing artifacts actually work? Numbered migration plan. Unlike /project-stage-detect, checks compliance not existence.",
+        "path": "skills/gamedev/adopt/SKILL.md",
+        "group": "gamedev"
     },
     {
-        "name":  "dispatching-parallel-agents",
-        "description":  "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
-        "path":  "skills/workflow/dispatching-parallel-agents/SKILL.md",
-        "group":  "workflow"
+        "name": "ai-behavior-trees-utility-ai",
+        "description": ">",
+        "path": "skills/gamedev/ai-behavior-trees-utility-ai/SKILL.md",
+        "group": "gamedev"
     },
     {
-        "name":  "executing-plans",
-        "description":  "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
-        "path":  "skills/workflow/executing-plans/SKILL.md",
-        "group":  "workflow"
+        "name": "animation",
+        "description": "Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP.",
+        "path": "skills/gamedev/animation/SKILL.md",
+        "group": "gamedev"
     },
     {
-        "name":  "finishing-a-development-branch",
-        "description":  "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
-        "path":  "skills/workflow/finishing-a-development-branch/SKILL.md",
-        "group":  "workflow"
+        "name": "architecture-decision",
+        "description": "Create an ADR documenting a technical decision: context, alternatives considered, consequences.",
+        "path": "skills/gamedev/architecture-decision/SKILL.md",
+        "group": "gamedev"
     },
     {
-        "name":  "writing-plans",
-        "description":  "Use when you have a spec or requirements for a multi-step task, before touching code",
-        "path":  "skills/workflow/writing-plans/SKILL.md",
-        "group":  "workflow"
+        "name": "architecture-review",
+        "description": "Traceability matrix mapping GDD requirements to ADRs. Finds gaps, cross-ADR conflicts, engine compatibility. PASS/CONCERNS/NOT ASSESSED/FAIL.",
+        "path": "skills/gamedev/architecture-review/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "art-bible",
+        "description": "Author the Art Bible — visual identity gating asset production. Run before /map-systems.",
+        "path": "skills/gamedev/art-bible/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "asset-audit",
+        "description": "Audit assets against naming conventions, file size budgets, format standards. Finds orphaned assets, missing references.",
+        "path": "skills/gamedev/asset-audit/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "asset-optimization",
+        "description": "Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance. Use before export on all production assets via MCP.",
+        "path": "skills/gamedev/asset-optimization/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "asset-spec",
+        "description": "Per-asset visual specs plus AI generation prompts from GDDs and character profiles. After the art bible.",
+        "path": "skills/gamedev/asset-spec/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "audio-design",
+        "description": ">",
+        "path": "skills/gamedev/audio-design/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "balance-check",
+        "description": "Find balance outliers, broken progressions, degenerate strategies, economy imbalances in formulas and data. 'Check game balance'.",
+        "path": "skills/gamedev/balance-check/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "bevy-ecs",
+        "description": ">",
+        "path": "skills/gamedev/bevy-ecs/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "blender-director",
+        "description": "Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art. Invoke for game-ready assets, hard surface, environment, character, creature, export, or any multi-skill Blender workflow.",
+        "path": "skills/gamedev/blender-director/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "blender-modeler",
+        "description": "Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scene structure in Blender via MCP.",
+        "path": "skills/gamedev/blender-modeler/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "brainstorm",
+        "description": "Guides the user through finding and choosing a game concept. Use when the user wants game ideas, a new concept, a game jam idea, or to explore other directions, including dropping the current idea and starting over.",
+        "path": "skills/gamedev/brainstorm/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "bug-report",
+        "description": "Structured bug report from a description, or analyze code for potential bugs. Reproduction steps, severity.",
+        "path": "skills/gamedev/bug-report/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "bug-triage",
+        "description": "Re-evaluate open bugs — priority vs severity, assign to sprints, surface systemic trends. Run when the count grows.",
+        "path": "skills/gamedev/bug-triage/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "camera-cinematography",
+        "description": "Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP.",
+        "path": "skills/gamedev/camera-cinematography/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "camera-systems",
+        "description": ">",
+        "path": "skills/gamedev/camera-systems/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "card-game",
+        "description": ">",
+        "path": "skills/gamedev/card-game/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "changelog",
+        "description": "Old name of /write-changelog. Prints one line, then runs /write-changelog.",
+        "path": "skills/gamedev/changelog/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "code-review",
+        "description": "Architectural review of written code: coding standards, SOLID, testability, performance.",
+        "path": "skills/gamedev/code-review/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "consistency-check",
+        "description": "Scan GDDs against the entity registry for cross-document conflicts. Grep-first approach targets conflicting sections, different stats.",
+        "path": "skills/gamedev/consistency-check/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "content-audit",
+        "description": "Audit GDD content counts against what's implemented — planned vs built.",
+        "path": "skills/gamedev/content-audit/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "create-architecture",
+        "description": "Author the architecture blueprint before code is written. Validates decisions against the pinned engine, flags knowledge gaps.",
+        "path": "skills/gamedev/create-architecture/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "create-control-manifest",
+        "description": "Builds a short list of must-do and never-do coding rules per system from accepted ADRs. Use when the user wants programmer rules or a cheat sheet from the ADRs, or needs it regenerated after ADR changes.",
+        "path": "skills/gamedev/create-control-manifest/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "create-epics",
+        "description": "Turns the GDDs and architecture into epics, one per architectural module. Use when the user wants to break the game into epics or plan the work before writing stories. Not for splitting one epic into stories.",
+        "path": "skills/gamedev/create-epics/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "create-game-assets",
+        "description": ">",
+        "path": "skills/gamedev/create-game-assets/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "create-stories",
+        "description": "Breaks one epic into implementable stories with acceptance criteria. Use when the user wants stories for an epic or the next batch of work to build. Not for turning the whole design into epics.",
+        "path": "skills/gamedev/create-stories/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "cut",
+        "description": "Proposes cuts and a polish list to finish the game from its brief and what is built; the person picks each cut. A game to sell also gets a release date and a feature freeze. Use when asked what to cut, how to finish or ship it, or for a polish list.",
+        "path": "skills/gamedev/cut/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "day-one-patch",
+        "description": "Day-one launch patch — focused fix for known issues found after gold master. Mini-sprint with QA gate and rollback.",
+        "path": "skills/gamedev/day-one-patch/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "defold-core",
+        "description": ">",
+        "path": "skills/gamedev/defold-core/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "design-review",
+        "description": "Reviews one design document for completeness, internal consistency, implementability, and design standards. Before handing to programmers.",
+        "path": "skills/gamedev/design-review/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "design-system",
+        "description": "Section-by-section GDD authoring for one system — walks through each required section, cross-references dependencies.",
+        "path": "skills/gamedev/design-system/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "dev-story",
+        "description": "Implements one story in code with tests, following its ADRs. Use when the user says to build, implement or start working on a story. Not for checking readiness beforehand or closing the story after.",
+        "path": "skills/gamedev/dev-story/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "dialogue-systems",
+        "description": ">",
+        "path": "skills/gamedev/dialogue-systems/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "ebitengine-game",
+        "description": ">",
+        "path": "skills/gamedev/ebitengine-game/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "estimate",
+        "description": "Estimate task effort from complexity, dependencies, velocity, risk. Structured estimate with confidence levels.",
+        "path": "skills/gamedev/estimate/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "fps-shooter",
+        "description": ">",
+        "path": "skills/gamedev/fps-shooter/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "game-ai",
+        "description": ">",
+        "path": "skills/gamedev/game-ai/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "game-docs",
+        "description": ">",
+        "path": "skills/gamedev/game-docs/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "game-feel",
+        "description": ">",
+        "path": "skills/gamedev/game-feel/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "game-jam",
+        "description": ">",
+        "path": "skills/gamedev/game-jam/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "game-ui-ux",
+        "description": ">",
+        "path": "skills/gamedev/game-ui-ux/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "gamedev-router",
+        "description": ">",
+        "path": "skills/gamedev/gamedev-router/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "gate-check",
+        "description": "Ready to advance between development stages? PASS/CONCERNS/NOT ASSESSED/FAIL with blockers and required artifacts. 'Can we move to production?",
+        "path": "skills/gamedev/gate-check/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-2d-movement",
+        "description": ">",
+        "path": "skills/gamedev/godot-2d-movement/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-3d-essentials",
+        "description": ">",
+        "path": "skills/gamedev/godot-3d-essentials/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-animation",
+        "description": ">",
+        "path": "skills/gamedev/godot-animation/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-audio",
+        "description": ">",
+        "path": "skills/gamedev/godot-audio/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-csharp",
+        "description": ">",
+        "path": "skills/gamedev/godot-csharp/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-export",
+        "description": ">",
+        "path": "skills/gamedev/godot-export/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-gdscript",
+        "description": ">",
+        "path": "skills/gamedev/godot-gdscript/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-gdscript-headless-testing",
+        "description": ">",
+        "path": "skills/gamedev/godot-gdscript-headless-testing/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-multiplayer",
+        "description": ">",
+        "path": "skills/gamedev/godot-multiplayer/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-nodes-scenes",
+        "description": ">",
+        "path": "skills/gamedev/godot-nodes-scenes/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-physics",
+        "description": ">",
+        "path": "skills/gamedev/godot-physics/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-resources",
+        "description": ">",
+        "path": "skills/gamedev/godot-resources/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-shaders",
+        "description": ">",
+        "path": "skills/gamedev/godot-shaders/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-signals-groups",
+        "description": ">",
+        "path": "skills/gamedev/godot-signals-groups/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-tilemap",
+        "description": ">",
+        "path": "skills/gamedev/godot-tilemap/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "godot-ui-control",
+        "description": ">",
+        "path": "skills/gamedev/godot-ui-control/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "help",
+        "description": "Old name of /next-step. Prints one line, then runs /next-step.",
+        "path": "skills/gamedev/help/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "hotfix",
+        "description": "Emergency fix bypassing normal sprint process — hotfix branch, approvals tracked, backport verified, full audit trail.",
+        "path": "skills/gamedev/hotfix/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "input-systems",
+        "description": ">",
+        "path": "skills/gamedev/input-systems/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "itch-publish",
+        "description": ">",
+        "path": "skills/gamedev/itch-publish/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "launch-checklist",
+        "description": "Launch readiness across every department: code, content, store, marketing, community, infrastructure, legal, go/no-go sign-offs.",
+        "path": "skills/gamedev/launch-checklist/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "level-design",
+        "description": ">",
+        "path": "skills/gamedev/level-design/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "lighting",
+        "description": "Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination. Use for look development and scene atmosphere via MCP.",
+        "path": "skills/gamedev/lighting/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "localize",
+        "description": "Localization pipeline — find hardcoded strings, extract string tables, cultural review, VO, RTL, enforce string freeze.",
+        "path": "skills/gamedev/localize/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "love2d-core",
+        "description": ">",
+        "path": "skills/gamedev/love2d-core/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "map-systems",
+        "description": "Decompose a concept into individual systems, map dependencies, prioritize design order, create the systems index.",
+        "path": "skills/gamedev/map-systems/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "materials",
+        "description": "Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via MCP.",
+        "path": "skills/gamedev/materials/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "milestone-review",
+        "description": "Milestone progress review — completeness, quality metrics, risk, go/no-go recommendation. At checkpoints or before a deadline.",
+        "path": "skills/gamedev/milestone-review/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "next-step",
+        "description": "Names the one next step: make a game, change it after play, grow it, or the next studio-mode step. Use when asked what to do next, or stuck.",
+        "path": "skills/gamedev/next-step/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "onboard",
+        "description": "Onboarding doc for a new contributor or agent — project state, conventions, priorities relevant to the specified role.",
+        "path": "skills/gamedev/onboard/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "patch-notes",
+        "description": "Player-facing patch notes from git history and changelogs. Translates developer language into player communication.",
+        "path": "skills/gamedev/patch-notes/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "perf-profile",
+        "description": "Performance profiling — find bottlenecks, measure against budgets, produce ranked optimization recommendations.",
+        "path": "skills/gamedev/perf-profile/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "phaser-arcade-physics",
+        "description": ">",
+        "path": "skills/gamedev/phaser-arcade-physics/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "phaser-core",
+        "description": ">",
+        "path": "skills/gamedev/phaser-core/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "physics-tuning",
+        "description": ">",
+        "path": "skills/gamedev/physics-tuning/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "pixijs-rendering",
+        "description": ">",
+        "path": "skills/gamedev/pixijs-rendering/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "platformer",
+        "description": ">",
+        "path": "skills/gamedev/platformer/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "playtest-report",
+        "description": "Structured playtest report template, or turn existing playtest notes into structured feedback.",
+        "path": "skills/gamedev/playtest-report/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "procedural-gen",
+        "description": ">",
+        "path": "skills/gamedev/procedural-gen/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "procedural-modeling",
+        "description": "Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-fi panels using Geometry Nodes and modifier-based workflows in Blender via MCP.",
+        "path": "skills/gamedev/procedural-modeling/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "project-settings",
+        "description": "Shows or changes a project setting and where its value comes from. Use to check or set one.",
+        "path": "skills/gamedev/project-settings/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "project-stage-detect",
+        "description": "Analyze project state, detect stage, identify gaps, recommend next steps. 'Where are we in development?",
+        "path": "skills/gamedev/project-stage-detect/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "propagate-design-change",
+        "description": "Finds architecture decisions (ADRs) made stale by a changed GDD and walks through resolving each. Use when the user changed a number or rule in a GDD and asks which ADRs or architecture decisions are now out of date.",
+        "path": "skills/gamedev/propagate-design-change/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "prototype-fast",
+        "description": ">",
+        "path": "skills/gamedev/prototype-fast/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "puzzle",
+        "description": ">",
+        "path": "skills/gamedev/puzzle/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "pygame-core",
+        "description": ">",
+        "path": "skills/gamedev/pygame-core/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "qa-plan",
+        "description": "QA test plan for a sprint — classifies stories by Logic/Integration/Visual/UI, covers automated tests, manual cases, smoke scope.",
+        "path": "skills/gamedev/qa-plan/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "quick-design",
+        "description": "Lightweight spec for small changes — tuning adjustments, minor mechanics. Embeds directly into stories; skips full GDD.",
+        "path": "skills/gamedev/quick-design/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "regression-suite",
+        "description": "Map test coverage to GDD critical paths, find fixed bugs lacking regression tests, flag drift from new features.",
+        "path": "skills/gamedev/regression-suite/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "release-checklist",
+        "description": "Pre-release checklist — build verification, certification requirements, store metadata, launch readiness.",
+        "path": "skills/gamedev/release-checklist/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "rendering",
+        "description": "Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization. Use for final output and look validation via MCP.",
+        "path": "skills/gamedev/rendering/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "retrospective",
+        "description": "Sprint or milestone retrospective from completed work, velocity, blockers. Actionable insights for the next iteration.",
+        "path": "skills/gamedev/retrospective/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "reverse-document",
+        "description": "Writes missing design or architecture docs, or a game's brief, from code. Use when code or prototypes have no docs.",
+        "path": "skills/gamedev/reverse-document/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "review-all-gdds",
+        "description": "Holistic cross-GDD review — contradictions between systems, dominant strategies, economic imbalance, cognitive overload, pillar drift.",
+        "path": "skills/gamedev/review-all-gdds/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "rigging",
+        "description": "Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers. Use before animation on deforming assets via MCP.",
+        "path": "skills/gamedev/rigging/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "roblox-characters",
+        "description": ">",
+        "path": "skills/gamedev/roblox-characters/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "roblox-datastores",
+        "description": ">",
+        "path": "skills/gamedev/roblox-datastores/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "roblox-luau",
+        "description": ">",
+        "path": "skills/gamedev/roblox-luau/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "roblox-networking",
+        "description": ">",
+        "path": "skills/gamedev/roblox-networking/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "roblox-physics",
+        "description": ">",
+        "path": "skills/gamedev/roblox-physics/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "roblox-simulator-economy",
+        "description": ">",
+        "path": "skills/gamedev/roblox-simulator-economy/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "roblox-studio-workflow",
+        "description": ">",
+        "path": "skills/gamedev/roblox-studio-workflow/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "roblox-ui",
+        "description": ">",
+        "path": "skills/gamedev/roblox-ui/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "roguelike",
+        "description": ">",
+        "path": "skills/gamedev/roguelike/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "rpg",
+        "description": ">",
+        "path": "skills/gamedev/rpg/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "save-systems",
+        "description": ">",
+        "path": "skills/gamedev/save-systems/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "scope-check",
+        "description": "Scope creep check — current scope versus the original plan. Flags additions, quantifies bloat, recommends cuts. 'Any scope creep?' Finishing a game from its brief is /cut's.",
+        "path": "skills/gamedev/scope-check/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "sculpting",
+        "description": "Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is needed before retopology in Blender via MCP.",
+        "path": "skills/gamedev/sculpting/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "security-audit",
+        "description": "Security audit — save tampering, cheat vectors, network exploits, data exposure, input validation. Before public or multiplayer release.",
+        "path": "skills/gamedev/security-audit/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "settings",
+        "description": "Old name of /project-settings. Prints one line, then runs /project-settings.",
+        "path": "skills/gamedev/settings/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "setup-engine",
+        "description": "Sets up and pins the engine version: web for a new project unless Godot, Unity or Unreal is named. Use to choose or upgrade it.",
+        "path": "skills/gamedev/setup-engine/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "shader-programming",
+        "description": ">",
+        "path": "skills/gamedev/shader-programming/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "skill-improve",
+        "description": "Improve a skill via a test-fix-retest loop — static checks, targeted fixes, keep or revert on score change.",
+        "path": "skills/gamedev/skill-improve/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "skill-test",
+        "description": "Validate skill files for structural compliance and behavioral correctness. Four modes: static linter, spec, category rubric, audit.",
+        "path": "skills/gamedev/skill-test/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "smoke-check",
+        "description": "Critical-path smoke gate before QA hand-off — runs the automated suite. A failed check means the build is not QA-ready.",
+        "path": "skills/gamedev/smoke-check/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "soak-test",
+        "description": "Soak test protocol for extended play — what to observe and log for slow leaks, fatigue, late-appearing edge cases.",
+        "path": "skills/gamedev/soak-test/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "sprint-plan",
+        "description": "New or updated sprint plan from the current milestone, completed work, and available capacity.",
+        "path": "skills/gamedev/sprint-plan/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "sprint-status",
+        "description": "Fast, concise sprint snapshot — burndown and emerging risks for situational awareness. 'How is the sprint going?",
+        "path": "skills/gamedev/sprint-status/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "start",
+        "description": "Guides a first-time user through onboarding and picks the right workflow. Use when the user is new, just cloned or installed the studio, has no idea or engine yet, asks where to begin, or wants to bring in an existing game. A request for a game itself ('make me a game where...') is /prototype's.",
+        "path": "skills/gamedev/start/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "steam-publish",
+        "description": ">",
+        "path": "skills/gamedev/steam-publish/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "story-done",
+        "description": "Closes a finished story: verifies each acceptance criterion, checks for design or ADR deviations and updates its status. Use when the user says a story is done, finished or ready to close.",
+        "path": "skills/gamedev/story-done/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "story-readiness",
+        "description": "Checks whether a story is ready to implement: clear acceptance criteria, no open questions, valid ADR and dependencies. Use when the user asks if a story, or the sprint's stories, are ready to start or build.",
+        "path": "skills/gamedev/story-readiness/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "survival-crafting",
+        "description": ">",
+        "path": "skills/gamedev/survival-crafting/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "team-audio",
+        "description": "Orchestrate the audio team — audio-director, sound-designer, technical-artist, gameplay-programmer — direction through implementation.",
+        "path": "skills/gamedev/team-audio/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "team-combat",
+        "description": "Orchestrate the combat team — game-designer, gameplay-programmer, ai-programmer, technical-artist, sound-designer, qa-tester — design through implement and validate.",
+        "path": "skills/gamedev/team-combat/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "team-level",
+        "description": "Orchestrate the level team — level-designer, narrative-director, world-builder, art-director, systems-designer, qa-tester — for complete area creation.",
+        "path": "skills/gamedev/team-level/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "team-live-ops",
+        "description": "Orchestrate the live-ops team — live-ops-designer, economy-designer, analytics-engineer, community-manager, writer — for a season or live event.",
+        "path": "skills/gamedev/team-live-ops/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "team-narrative",
+        "description": "Orchestrate the narrative team — narrative-director, writer, world-builder, level-designer — for story, world lore, narrative-driven levels.",
+        "path": "skills/gamedev/team-narrative/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "team-polish",
+        "description": "Orchestrate the polish team — performance-analyst, technical-artist, sound-designer, qa-tester — to optimize and harden a feature or area.",
+        "path": "skills/gamedev/team-polish/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "team-qa",
+        "description": "Orchestrate the QA team through a full testing cycle — qa-lead strategy and test plan, qa-tester case writing, execution, sign-off.",
+        "path": "skills/gamedev/team-qa/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "team-release",
+        "description": "Orchestrate the release team — release-manager, qa-lead, devops-engineer, producer — to execute a release from candidate to deployment.",
+        "path": "skills/gamedev/team-release/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "team-ui",
+        "description": "Orchestrate the UI team through the UX pipeline — authoring, visual design, implementation, review, polish. Uses /ux-design, /ux-review, studio templates.",
+        "path": "skills/gamedev/team-ui/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "tech-debt",
+        "description": "Track, categorize and prioritize technical debt across the codebase — scans for debt indicators, maintains a register.",
+        "path": "skills/gamedev/tech-debt/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "test-evidence-review",
+        "description": "Quality review of test files and evidence — goes beyond existence, evaluates assertion coverage. ADEQUATE/INCOMPLETE/MISSING/NOT ASSESSED per story.",
+        "path": "skills/gamedev/test-evidence-review/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "test-flakiness",
+        "description": "Find flaky tests from CI logs — aggregates pass rates, spots intermittent failures, recommends quarantine. After multiple runs.",
+        "path": "skills/gamedev/test-flakiness/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "test-helpers",
+        "description": "Generate engine-specific test helper libraries — assertion utilities, factory functions, mocks in the engine's test folder. Reduces boilerplate.",
+        "path": "skills/gamedev/test-helpers/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "test-setup",
+        "description": "Sets up the test framework and CI: tests/ directory, engine runner, GitHub Actions workflow. Use once, before the first sprint.",
+        "path": "skills/gamedev/test-setup/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-3d-generator",
+        "description": "Generate, texture, rig, animate, decimate, convert, and download 3D assets for Three.js games via the Tripo OpenAPI v3. Use for text-to-3D, image-to-3D, game-ready GLB/FBX hero characters, creatures, vehicles, buildings, props, weapons, auto-rigging, animation retargeting, model retexturing, and smart low-poly decimation; not for procedural kits (threejs-aaa-graphics-builder) or real-time VFX (threejs-aaa-vfx-builder). Pair with threejs-image-generator for concepts first.",
+        "path": "skills/gamedev/threejs-3d-generator/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-aaa-graphics-builder",
+        "description": "Upgrade Three.js games from prototype visuals to premium browser graphics: art-direction critique, procedural hero/world model kits, PBR material and texture libraries, lighting and shadows, surface shaders (onBeforeCompile, skies, HDR bloom), LOD/instancing, render budgets, and the 10-category visual scorecard. Use when scenes look basic or need authored geometry, materials, lighting, or scoring; delegate complex combat, ability, spell, explosion, trail, and optical impact VFX to threejs-aaa-vfx-builder.",
+        "path": "skills/gamedev/threejs-aaa-graphics-builder/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-aaa-vfx-builder",
+        "description": "Author AAA real-time Three.js game VFX: combat abilities, spells, weapon fire, melee slashes, explosions, shields, portals, boosts, and environmental FX. Covers 5-beat choreography, anti-circle 3D topology diversity, 2-pass HDR DepthTexture soft particles and contact rims, procedural noise/curl-flowmap atlases, NaN-safe stylized shaders, dynamic trails and fractal lightning, bone-anchored cast/muzzle anticipation, and optical shockwave/heat-haze/lensing/impact-frame post passes. Use when building or upgrading game VFX; not for base hero/world modeling (threejs-aaa-graphics-builder) or core gameplay/hitstop mechanics (threejs-gameplay-systems).",
+        "path": "skills/gamedev/threejs-aaa-vfx-builder/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-audio-generator",
+        "description": "Generate, convert, clean, and integrate audio for Three.js browser games with ElevenLabs: sound effects, looping ambience, music tracks and loops (menu, gameplay, boss, victory/defeat stingers), UI sounds, impact/weapon/vehicle audio, creature and boss stingers, announcer and dialogue TTS, voice conversion from a scratch performance, voice cleanup, audio manifests, and Web Audio integration.",
+        "path": "skills/gamedev/threejs-audio-generator/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-debug-profiler",
+        "description": "Debug and profile Three.js browser games: blank canvases, HDR bloom NaN blackouts, composer/depth feedback bugs, render and runtime errors, asset and audio loading, animation/retargeting bugs, resize, mobile input, plus performance profiling of draw calls, triangles, textures, memory, shader/VFX/post-processing cost, and bundle size. Use when diagnosing defects or optimizing frame times; not for greenfield feature authoring.",
+        "path": "skills/gamedev/threejs-debug-profiler/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-game-director",
+        "description": "Entrypoint for building, upgrading, and finishing Three.js browser games. Routes work across the nine sibling threejs-* skills for gameplay, graphics, AAA VFX, UI, 3D/image/audio generation, debugging, and release. Use for any request to build, upgrade, polish, or ship a Three.js game as a whole, from a small arcade prototype to a premium release.",
+        "path": "skills/gamedev/threejs-game-director/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-game-ui-designer",
+        "description": "Design premium Three.js game UI: HUDs, menus, overlays, pause/win/lose screens, settings, icon controls, touch UI, typography, responsive layout, safe areas, text fit, and UI/world cohesion. Use for HUD and overlay layout or styling; not for 3D scene rendering, shaders, or VFX (threejs-aaa-graphics-builder, threejs-aaa-vfx-builder).",
+        "path": "skills/gamedev/threejs-game-ui-designer/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-gameplay-systems",
+        "description": "Build and iterate playable Three.js game systems: starter scaffold, architecture, design briefs, core loops, level and encounter design, entities, input, camera, collision and physics, scoring, objectives, and kinesthetic game feel (hitstop, trauma shake, FOV punch, squash-stretch). Use for first playable slices, new Vite/TS/Three.js setups, mechanics, physics, and feel; not for custom 3D VFX shaders (threejs-aaa-vfx-builder) or art/lighting passes (threejs-aaa-graphics-builder).",
+        "path": "skills/gamedev/threejs-gameplay-systems/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-gltf-loading",
+        "description": ">",
+        "path": "skills/gamedev/threejs-gltf-loading/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-image-generator",
+        "description": "Generate and edit 2D image assets for Three.js games with Google's Gemini image API: concept sheets, image-to-3D inputs, texture and material references, sky and background plates, decals, logos, icons, GUI art, title and menu art, and marketing stills. Use for 2D asset creation or image editing; not for runtime procedural VFX noise/flowmaps (threejs-aaa-vfx-builder) or 3D mesh generation (threejs-3d-generator).",
+        "path": "skills/gamedev/threejs-image-generator/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-materials-lighting",
+        "description": ">",
+        "path": "skills/gamedev/threejs-materials-lighting/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-qa-release",
+        "description": "Verify and release Three.js browser games: playtest QA, automated bot playtests, mobile and responsive checks, production builds, static-hosting base paths, debug gating, bundle review, screenshots, visual regression baselines, canvas-pixel inspection with measured metrics, and release risk reports.",
+        "path": "skills/gamedev/threejs-qa-release/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "threejs-scene-setup",
+        "description": ">",
+        "path": "skills/gamedev/threejs-scene-setup/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "tower-defense",
+        "description": ">",
+        "path": "skills/gamedev/tower-defense/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unity-animation",
+        "description": ">",
+        "path": "skills/gamedev/unity-animation/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unity-build-pipeline",
+        "description": ">",
+        "path": "skills/gamedev/unity-build-pipeline/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unity-build-size",
+        "description": ">",
+        "path": "skills/gamedev/unity-build-size/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unity-csharp-scripting",
+        "description": ">",
+        "path": "skills/gamedev/unity-csharp-scripting/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unity-input-system",
+        "description": ">",
+        "path": "skills/gamedev/unity-input-system/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unity-navmesh",
+        "description": ">",
+        "path": "skills/gamedev/unity-navmesh/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unity-physics",
+        "description": ">",
+        "path": "skills/gamedev/unity-physics/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unity-scriptableobjects",
+        "description": ">",
+        "path": "skills/gamedev/unity-scriptableobjects/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unity-tilemap-2d",
+        "description": ">",
+        "path": "skills/gamedev/unity-tilemap-2d/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unreal-behavior-trees",
+        "description": ">",
+        "path": "skills/gamedev/unreal-behavior-trees/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unreal-blueprints",
+        "description": ">",
+        "path": "skills/gamedev/unreal-blueprints/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unreal-cpp-gameplay",
+        "description": ">",
+        "path": "skills/gamedev/unreal-cpp-gameplay/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unreal-enhanced-input",
+        "description": ">",
+        "path": "skills/gamedev/unreal-enhanced-input/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unreal-niagara",
+        "description": ">",
+        "path": "skills/gamedev/unreal-niagara/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "unreal-packaging",
+        "description": ">",
+        "path": "skills/gamedev/unreal-packaging/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "uv-workflow",
+        "description": "Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshes for texturing and engine export in Blender via MCP.",
+        "path": "skills/gamedev/uv-workflow/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "ux-design",
+        "description": "Section-by-section UX spec authoring for a screen, flow or HUD. Reads the player journey to provide context; also project-wide accessibility.",
+        "path": "skills/gamedev/ux-design/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "ux-review",
+        "description": "Validate a UX spec, HUD design or pattern library — accessibility, GDD alignment, readiness. APPROVED / NOT ASSESSED / NEEDS REVISION / MAJOR REVISION NEEDED.",
+        "path": "skills/gamedev/ux-review/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "vertical-slice",
+        "description": "Pre-production validation — end-to-end build to confirm the full loop is achievable before committing to Production. After GDDs, architecture, UX specs.",
+        "path": "skills/gamedev/vertical-slice/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "visual-novel",
+        "description": ">",
+        "path": "skills/gamedev/visual-novel/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "write-changelog",
+        "description": "Writes a changelog from git commits and sprint data. Use for an internal or player-facing one.",
+        "path": "skills/gamedev/write-changelog/SKILL.md",
+        "group": "gamedev"
+    },
+    {
+        "name": "macos-applescript",
+        "description": "Use when automating macOS applications and system features with AppleScript through the applescript MCP — Finder, System Settings, Safari/Chrome, Notes, Calendar, Reminders, Messages, Mail, Music, Shortcuts, windows, dialogs, notifications, clipboard, volume, dark mode, sleep, and app scripting. Covers permissions, safe recipes, JXA/osascript fallback, and confirmation rules.",
+        "path": "skills/macos/macos-applescript/SKILL.md",
+        "group": "macos"
+    },
+    {
+        "name": "macos-control",
+        "description": "Use when controlling macOS through the macos-control MCP — taking screenshots, OCR-reading the screen, finding text, clicking, double-clicking, typing, pressing keys, scrolling, launching apps, reading UI elements, or driving Chrome/Safari pages. Covers the see-think-act loop, Retina and multi-display coordinates, batch actions, permissions, and verification.",
+        "path": "skills/macos/macos-control/SKILL.md",
+        "group": "macos"
+    },
+    {
+        "name": "macos-hands-free",
+        "description": "Use when operating the Mac hands-free with Hex voice dictation plus the macOS control MCPs — dictating commands into OpenCode, confirming risky actions aloud, using Annotate screen recordings, and chaining voice input to open-computer-use, macos-control, applescript, or shell actions.",
+        "path": "skills/macos/macos-hands-free/SKILL.md",
+        "group": "macos"
+    },
+    {
+        "name": "macos-permissions",
+        "description": "Use when a macOS automation tool reports permission denied, blank screenshots, empty OCR, blocked clicks/typing, AppleScript error -1743, or when setting up Accessibility, Screen Recording, Automation, Full Disk Access, or Input Monitoring for OpenCode, Open Computer Use, macos-control, or AppleScript. Covers TCC panes, exact helper paths, resets, and verification.",
+        "path": "skills/macos/macos-permissions/SKILL.md",
+        "group": "macos"
+    },
+    {
+        "name": "macos-system",
+        "description": "Use when administering macOS from OpenCode's shell — system information, processes, disk space, network, power, displays, audio, clipboard, screenshots, Shortcuts CLI, defaults, launch agents, software updates, file permissions, and safe diagnostics. Covers when to use shell instead of AppleScript or the UI MCPs.",
+        "path": "skills/macos/macos-system/SKILL.md",
+        "group": "macos"
+    },
+    {
+        "name": "open-computer-use",
+        "description": "Platform-neutral guidance for using Open Computer Use, the open-source Computer Use MCP server and CLI for macOS, Linux, and Windows. Use when an agent needs to install, verify, troubleshoot, configure, or operate Open Computer Use through its native CLI, stdio MCP server, or direct Computer Use tool calls.",
+        "path": "skills/macos/open-computer-use/SKILL.md",
+        "group": "macos"
+    },
+    {
+        "name": "using-crazy-skills",
+        "description": "Use when starting any conversation in a Crazy Skills project — establishes how to find and use Crazy Skills, requiring skill invocation before ANY response including clarifying questions",
+        "path": "skills/meta/using-crazy-skills/SKILL.md",
+        "group": "meta"
+    },
+    {
+        "name": "writing-skills",
+        "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+        "path": "skills/meta/writing-skills/SKILL.md",
+        "group": "meta"
+    },
+    {
+        "name": "core-web-vitals",
+        "description": "Use when diagnosing or optimizing LCP, INP, CLS — Core Web Vitals at the 75th percentile (LCP ≤2.5s, INP ≤200ms, CLS ≤0.1).",
+        "path": "skills/performance/core-web-vitals/SKILL.md",
+        "group": "performance"
+    },
+    {
+        "name": "performance-optimization",
+        "description": "Use when optimizing performance — measure first, then profile, bundle, and fix loading or runtime. Covers Core Web Vitals targets, profiling workflows, and React/Next.js patterns.",
+        "path": "skills/performance/performance-optimization/SKILL.md",
+        "group": "performance"
+    },
+    {
+        "name": "context-compression",
+        "description": "Use when agent sessions generate long histories, context window limits are hit, or you need to preserve decisions and artifact trails across compression.",
+        "path": "skills/productivity/context-compression/SKILL.md",
+        "group": "productivity"
+    },
+    {
+        "name": "prompt-enhancement",
+        "description": "Use when enhancing or optimizing input prompts — transform vague prompts into precision instructions with RSCIT, hallucination guards, and compression to get the best results.",
+        "path": "skills/productivity/prompt-enhancement/SKILL.md",
+        "group": "productivity"
+    },
+    {
+        "name": "token-efficiency",
+        "description": "Use when you want to minimize token usage — efficient file reads, command execution, output handling, and model selection for cost-effective sessions.",
+        "path": "skills/productivity/token-efficiency/SKILL.md",
+        "group": "productivity"
+    },
+    {
+        "name": "systematic-debugging",
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+        "path": "skills/quality/systematic-debugging/SKILL.md",
+        "group": "quality"
+    },
+    {
+        "name": "test-driven-development",
+        "description": "Use when implementing any feature or bugfix, before writing implementation code",
+        "path": "skills/quality/test-driven-development/SKILL.md",
+        "group": "quality"
+    },
+    {
+        "name": "verification-before-completion",
+        "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+        "path": "skills/quality/verification-before-completion/SKILL.md",
+        "group": "quality"
+    },
+    {
+        "name": "receiving-code-review",
+        "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+        "path": "skills/review/receiving-code-review/SKILL.md",
+        "group": "review"
+    },
+    {
+        "name": "requesting-code-review",
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+        "path": "skills/review/requesting-code-review/SKILL.md",
+        "group": "review"
+    },
+    {
+        "name": "security-and-hardening",
+        "description": "Use when handling user input, auth, secrets, or external integrations — prevent OWASP Top 10, enforce auth patterns, secrets management, and dependency auditing.",
+        "path": "skills/security/security-and-hardening/SKILL.md",
+        "group": "security"
+    },
+    {
+        "name": "ai-video-editor",
+        "description": "Edit a talking-head video end to end for free. Asks a few questions, cuts silent parts and mistakes (retakes, false starts) using local Whisper, adds code-drawn motion graphics in one of 7 Nafay 3D styles, and renders the final MP4. English and Hindi. Use when the user gives a video file and wants it edited, cut, or given motion graphics.",
+        "path": "skills/video/ai-video-editor/SKILL.md",
+        "group": "video"
+    },
+    {
+        "name": "faceless-shorts",
+        "description": "Make narrated faceless YouTube Shorts / TikToks / Reels fully in code on the user's computer, with a free local AI voice and word-synced captions, $0. Six styles - Deep Dive 3D (Zack D. Films-like 3D \"what happens if\" body/science explainers), Night File 3D (unsolved mysteries, true crime), Inside Out (flat 2D x-ray explainers), Stick Story (stick-figure \"what would you do if\" survival steps), Paper Atlas (history in cut paper with maps), Tall Tale 3D (funny true stories with flat 2D cartoon people in a sunny 3D world, one-word captions). Use whenever someone wants a faceless short, a what-if or what-happens-if explainer, a Zack D. Films style video, a mystery or true-crime short, a stick-figure story, a history short, a funny true story or storytime cartoon short, or a video in one of these styles, even from just a topic. Can also upload the finished short to the user's YouTube channel through Zapier when they ask.",
+        "path": "skills/video/faceless-shorts/SKILL.md",
+        "group": "video"
+    },
+    {
+        "name": "ffmpeg-skill",
+        "description": "Edit video and audio with local FFmpeg: cut, join, reframe, speed, captions, overlays, silence removal, sync, loudness, HDR to SDR, platform exports and checks. Use whenever the user mentions a video or audio file (mp4, mov, wav, m4a), footage, captions, a reel or short, YouTube/TikTok delivery, LUFS or ffmpeg, even without saying \"edit\". Needs FFmpeg 6.1+ and Python 3.10+; stdlib only, no cloud.",
+        "path": "skills/video/ffmpeg-skill/SKILL.md",
+        "group": "video"
+    },
+    {
+        "name": "stream-clips",
+        "description": "Turns long livestreams and videos into ready-to-post vertical clips (TikTok, Reels, YouTube Shorts) on any topic or game (GTA 6, Valorant, Fortnite, Minecraft, chess, podcasts...). Finds the biggest recent streams for a topic, listens to the whole stream locally (Whisper), marks where the streamer got loud and where chat exploded, has an AI pick the moments that will go viral, then cuts 9:16 clips with the facecam on top and gameplay below, a title bar, word-by-word captions, and a POSTING.md with a caption and hashtags per clip. Free and local, no API keys; works on macOS and Windows from Claude Code, Codex, Gemini CLI or OpenCode. Use when someone wants to clip streams or streamers, make Shorts/TikToks from a VOD or long video, run a clipping side hustle or clipping campaign, or says \"clip this stream\", \"find the best moments\", \"make clips of <streamer>'s <game> stream\".",
+        "path": "skills/video/stream-clips/SKILL.md",
+        "group": "video"
+    },
+    {
+        "name": "brainstorming",
+        "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
+        "path": "skills/workflow/brainstorming/SKILL.md",
+        "group": "workflow"
+    },
+    {
+        "name": "dispatching-parallel-agents",
+        "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+        "path": "skills/workflow/dispatching-parallel-agents/SKILL.md",
+        "group": "workflow"
+    },
+    {
+        "name": "executing-plans",
+        "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints",
+        "path": "skills/workflow/executing-plans/SKILL.md",
+        "group": "workflow"
+    },
+    {
+        "name": "finishing-a-development-branch",
+        "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+        "path": "skills/workflow/finishing-a-development-branch/SKILL.md",
+        "group": "workflow"
+    },
+    {
+        "name": "writing-plans",
+        "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+        "path": "skills/workflow/writing-plans/SKILL.md",
+        "group": "workflow"
     }
 ]
